@@ -1,0 +1,3 @@
+[2026-12-25T19:49:04Z] input industries=['aviation ground services', 'fuel retail', 'port operations'] -> One ramp, one fuel farm, one port gate: shared ground assets across aviation and maritime
+[2026-12-25T19:49:04Z] input industries=['marine maintenance', 'cold chain', 'facility management'] -> One yard, one cold store, one facilities contract: shared maintenance crews across marine, cold and buildings
+[2026-12-25T19:49:04Z] input industries=['fuel retail', 'marine maintenance', 'facility management'] -> One forecourt, one marina, one building: shared compliance and maintenance across fuel, boats and facilities
